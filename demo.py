@@ -8,3 +8,7 @@ elif a<b:
     print("The first number is less than the second number.")
 else:
     print("The first number is equal to the second number.")
+    if c%2==0:
+        print("The sum of the two numbers is even.")
+    else:
+        print("The sum of the two numbers is odd.")
